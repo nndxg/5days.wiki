@@ -1,0 +1,1 @@
+Forward unit: 00 正常 01 ALU 10 MEM
