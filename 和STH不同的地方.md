@@ -6,5 +6,5 @@
 - flashfinished: PCRegister，，4组段间寄存器
 - PCMux的process中敏感信号比STH多出PCRollBack，以及判断逻辑有微小差别
 - HazardDetectionUnit中不考虑1111的特殊判定，改了逻辑
-- MemoryUnit中删掉了与flash相关的操作
+- MemoryUnit中删掉了与flash相关的操作/删掉了memorystate输出(dcm相关，以后要加回来)
 - **(important)** ID/EXE寄存器的输入中删除了branch和jump对应的flush操作，以支持decay slot
