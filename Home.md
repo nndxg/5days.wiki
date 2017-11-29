@@ -7,3 +7,9 @@
 - RegSrc2: 要读出的寄存器2编号去哪里找（注意不是寄存器号）：00,01 不写; 10 IR[10:8]；11 IR[7:5] (其实根本没有01)
 - ImmSrc: 立即数的选择与扩展
 - ALUSrcB: ALU的操作数2的来源：0 readData2；1 immediate
+- ALUop: ALU操作码
+- MemRead: 是否读内存（1是0否）
+- MemWrite: 是否写内存（1是0否）
+- WBSrc: 写回寄存器的数据来源：1 内存；2 ALU
+- isJump
+- isMFPC
