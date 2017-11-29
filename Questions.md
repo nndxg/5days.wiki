@@ -10,6 +10,8 @@ Registers中为何把所有寄存器结果送出？VGAController实现不好？
 
 reset时PC取什么值？有时全1有时全0（IdExeRegisters）。
 
+LW冲突处理有问题？暂停的一周期内指令都被flush掉了。
+
 ### Solved
 
 为什么MFPC使用PC+1而非PC?  solved
