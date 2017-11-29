@@ -6,3 +6,4 @@
 - flashfinished: PCRegister
 - PCMux的process中敏感信号比STH多出PCRollBack，以及判断逻辑有微小差别
 - HazardDetectionUnit中不考虑1111的特殊判定，改了逻辑
+- MemoryUnit中删掉了与flash相关的操作
