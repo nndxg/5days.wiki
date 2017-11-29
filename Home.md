@@ -10,6 +10,6 @@
 - ALUop: ALU操作码
 - MemRead: 是否读内存（1是0否）
 - MemWrite: 是否写内存（1是0否）
-- WBSrc: 写回寄存器的数据来源：1 内存；2 ALU
+- WBSrc: 写回寄存器的数据来源：1 内存；0 ALU
 - isJump
 - isMFPC
