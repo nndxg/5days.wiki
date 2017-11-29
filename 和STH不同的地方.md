@@ -7,4 +7,4 @@
 - PCMux的process中敏感信号比STH多出PCRollBack，以及判断逻辑有微小差别
 - HazardDetectionUnit中不考虑1111的特殊判定，改了逻辑
 - MemoryUnit中删掉了与flash相关的操作
-- (important) ID/EXE寄存器的输入中删除了branch和jump对应的flush操作，以支持decay slot
+- <b>(important)<\b> ID/EXE寄存器的输入中删除了branch和jump对应的flush操作，以支持decay slot
