@@ -3,7 +3,7 @@
 - ALUMuxB中ForwardB和ALUSrcB的嵌套关系，我分析这没有影响（如果操作数2是立即数时readReg2 == '1111'）
 - 恢复了branch计算的adder
 - StructConflictUnit删除了PC输入
-- flashfinished: PCRegister
+- flashfinished: PCRegister，，4组段间寄存器
 - PCMux的process中敏感信号比STH多出PCRollBack，以及判断逻辑有微小差别
 - HazardDetectionUnit中不考虑1111的特殊判定，改了逻辑
 - MemoryUnit中删掉了与flash相关的操作
