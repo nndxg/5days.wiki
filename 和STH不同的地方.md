@@ -10,3 +10,4 @@
 - **(important)** ID/EXE寄存器的输入中删除了branch和jump对应的flush操作，以支持decay slot
 - IfIdRegisters中没有显式处理keep情况
 - Registers和Imme中对非法输入直接输出全零，以保证其为组合逻辑
+- flash：cpu,IfIdReg(flashfinished),Register(flashfinished),IdExReg(flashfinished),PCReg(flashfinished),ExMemReg(flashfinished),MemWbReg(flashfinished),memory_unit
