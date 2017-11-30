@@ -9,3 +9,4 @@
 - MemoryUnit中删掉了与flash相关的操作/删掉了memorystate输出(dcm相关，以后要加回来)
 - **(important)** ID/EXE寄存器的输入中删除了branch和jump对应的flush操作，以支持decay slot
 - IfIdRegisters中没有显式处理keep情况
+- Registers和Imme中对非法输入直接输出全零，以保证其为组合逻辑
